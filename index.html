@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora conversiones de temperatura y medidas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+  <h1>Conversor de Unidades</h1>
+  <!-- tus inputs, selects y botones aquí -->
+</div>
+
+
+    <div class="bloque">
+      <p><b>Temperatura</b></p>
+      <label>GRADOS CENTÍGRADOS</label><br>
+      <input type="number" id="centigrados" placeholder="30"><br>
+      <button onclick="convertirTemperatura()">CONVERTIR</button>
+      <p>GRADOS FAHRENHEIT</p>
+      <div class="resultado" id="resultadoTemp">85 GF</div>
+    </div>
+
+    <div class="bloque">
+      <p><b>Medidas</b></p>
+      <label>MEDIDA EN CM</label><br>
+      <input type="number" id="centimetros" placeholder="100"><br>
+      <button onclick="convertirMedidas()">CONVERTIR</button>
+      <p>EN METROS</p>
+      <div class="resultado" id="resultadoMedida">1 M</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
